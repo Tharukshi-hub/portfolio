@@ -44,6 +44,12 @@ function Projects({setshowProjects}) {
       image: studyPlannerImage,
       description: "A project that helps students to plan their study schedule and get AI suggestions for better learning.",
       link: "https://github.com/Tharukshi-hub/Study-Planner"
+    },
+    {
+      title: "CodeMaster",
+      image: "",
+      description: "A web application that provides coding challenges and tutorials for developers to improve their skills.",
+      link: "https://github.com/Tharukshi-hub/CodeMaster"
     }
   ];
 
