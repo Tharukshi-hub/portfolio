@@ -67,9 +67,9 @@ function Projects({setshowProjects}) {
           </div>
         ))}
       </div>
-      <div className="button">
-        <button onClick={() => setshowProjects(false)}>Back to Home</button>
-      </div>
+        <button className="button" onClick={() => setshowProjects(false)}>
+                  Back to Home
+        </button>
       </div>
     </section>
   );

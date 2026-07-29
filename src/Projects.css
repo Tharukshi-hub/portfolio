@@ -26,7 +26,16 @@
 .button{
   margin-top: 10px ;
   padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
 }
+
+.button:hover{
+  background: #ffd369;
+}
+
 .project-card {
   background: white;
   color: black;
